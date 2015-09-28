@@ -1,7 +1,7 @@
 # Crops <br><br>
-* [Blueberries](http://github.com/kurohito/brewerymod/wiki/Crops#blueberries-)<br>
-* [Strawberries](http://github.com/kurohito/brewerymod/wiki/Crops#strawberries-)<br>
-* [Cocoa Beans](http://github.com/kurohito/brewerymod/wiki/Crops#cocoa-beans-)<br>
+* [Blueberries](http://github.com/kurohito/brewerymod/wiki/Crops#blueberries)<br>
+* [Strawberries](http://github.com/kurohito/brewerymod/wiki/Crops#strawberries)<br>
+* [Cocoa Beans](http://github.com/kurohito/brewerymod/wiki/Crops#cocoa-beans)<br>
 * [Garlic](http://github.com/kurohito/brewerymod/wiki/Crops#garlic-)<br>
 * [Rice](http://github.com/kurohito/brewerymod/wiki/Crops#rice-)<br>
 * [Sugarcane](http://github.com/kurohito/brewerymod/wiki/Crops#sugarcane-)<br>
