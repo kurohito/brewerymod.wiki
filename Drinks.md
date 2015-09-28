@@ -1,10 +1,10 @@
 ### Meads<br><br>
 
 [Corn Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#corn-mead)<br>
-[Pumpkin Spice Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#pumpkin-spice-mead)<br>
-[Strawberry Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#strawberry-mead)<br>
-[Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#mead)<br>
-[Golden Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#golden-mead)<br><br>
+[Pumpkin Spice Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#pumpkin-spice-mead-)<br>
+[Strawberry Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#strawberry-mead-)<br>
+[Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#mead-)<br>
+[Golden Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#golden-mead-)<br><br>
 
 ### Wines<br><br>
 
