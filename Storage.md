@@ -1,4 +1,4 @@
-# Specialist Items<br><br>
+# Storage<br><br>
 * [Empty Wooden Barrel](http://github.com/kurohito/brewerymod/wiki/Decorations#empty-wooden-barrel)<br><br>
 
 ***
