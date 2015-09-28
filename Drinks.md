@@ -1,10 +1,10 @@
 ### Meads<br><br>
 
-[Corn Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#Corn_Mead)<br>
-[Pumpkin Spice Mead](#)<br>
-[Strawberry Mead](#)<br>
-[Mead](#)<br>
-[Golden Mead](#)<br><br>
+[Corn Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#corn-mead)<br>
+[Pumpkin Spice Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#pumpkin-spice-mead)<br>
+[Strawberry Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#strawberry-mead)<br>
+[Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#mead)<br>
+[Golden Mead](http://github.com/kurohito/brewerymod/wiki/Drinks#golden-mead)<br><br>
 
 ### Wines<br><br>
 
@@ -40,3 +40,14 @@
 <br><br>
 ### Corn Mead<br>
 ![Corn Mead Recipe](http://i794.photobucket.com/albums/yy224/blindrite/Brewery%20Mod/Recipes/corn_mead-recipe.png)<br>
+### Pumpkin Spice Mead <br>
+![Pumpkin Spice Mead Recipe](http://i794.photobucket.com/albums/yy224/blindrite/Brewery%20Mod/Recipes/pumpkin_spice_mead_recipe.png)
+<br>
+### Strawberry Mead <br>
+![Strawberry Mead](http://i794.photobucket.com/albums/yy224/blindrite/Brewery%20Mod/Recipes/strawberry_mead_recipe.png)
+<br>
+### Mead <br>
+![Mead Recipe](http://i794.photobucket.com/albums/yy224/blindrite/Brewery%20Mod/Recipes/mead_recipe.png)
+<br>
+### Golden Mead <br>
+![Golden Mead Recipe](http://i794.photobucket.com/albums/yy224/blindrite/Brewery%20Mod/Recipes/golden_mead_recipe.png)<br>
