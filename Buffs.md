@@ -1,6 +1,6 @@
 # Buffs<br>
 <br>
-Here you will find the info for the various Buffs contained within Brewery Mod.<br><br>
+Here you will find the info for the various Buffs I plan to add to Brewery Mod.<br><br>
 <br>
 ### Buzzed<br>
 ![Buzzed](http://i794.photobucket.com/albums/yy224/blindrite/Brewery%20Mod/Buffs/buzzed.png)<br>
